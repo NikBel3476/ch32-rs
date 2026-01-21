@@ -39,6 +39,22 @@ TMR*:
     _strip:
       - "*_"
 
+I2C:
+  _strip:
+    - "I2C_*"
+  # duplicated in svd: RB_I2C_PECX
+  # _delete:
+  #   - "*_PEC"
+
+  "*":
+    _strip:
+      - "I2C_"
+
+  # UNSAFE: only error flags should be RW0
+  _modify:
+    STAR1:
+      access: read-write
+
 ADC:
   _strip:
     - "ADC_"

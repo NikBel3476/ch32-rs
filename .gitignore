@@ -11,8 +11,10 @@ Cargo.lock
 
 /out/
 .venv
+venv
 
 .vscode/
 *.patched
 
 .DS_Store
+.python-version
